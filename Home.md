@@ -4,50 +4,6 @@ By Ricky Donalson
 
  	SpreadsheetLight
 
-
- 
-Table of Contents
-Initializing the Exporter	4
-Static Implementation Functions:	5
-OutputWorkbook:	5
-·	(Overload 1) Use DataTable – Output to Web Page.	5
-·	(Overload 2) Use DataSet – Output to a File.	6
-·	(Overload 3) Use DataSet – Output to Named Workbook in Specific Location	7
-Setting up the DataSet	8
-Entity Relationship – Four Related Tables:	8
-Programmatic Construction:	9
-Output:	10
-Entity Relationship – Three Related Tables:	11
-Programmatic Construction:	12
-Output:	13
-Entity Relationship – Two Related Tables:	14
-Programmatic Construction:	15
-Output:	16
-Entity Relationship – Four Unrelated Tables:	17
-Programmatic Construction:	18
-Output:	19
-Setting up User-Defined-Settings	20
-The Settings Class	20
-Properties	20
-The ChildSetting Class	21
-Properties	21
-Setting up User-Defined-Columns (UDCs)	24
-Properties	24
-Examples	27
-Configuring the Settings Class	27
-Configuring the ChildSetting Class	27
-Parameter Injection	27
-Constructor Injection	28
-Example 1	28
-Example 2	28
-Configuring the Column Class	28
-Parameter Injection	28
-Constructor Injection	29
-Example 1	29
-Example 2	29
-Putting It All Together	30
-
- 
 Initializing the Exporter
 The “Exporter” has static components make it very easy to use.
 The helper is flexible in that it will place separate DataTables with no parent-child relation on separate Sheets within the same Workbook, but if there is a relation then the tables will be grouped on the same Sheet.  For example, if there are four tables in the DataSet, and two are related and two are not, then the two unrelated tables will appear on separate sheets, while the two related tables will grouped on the same Sheet.
