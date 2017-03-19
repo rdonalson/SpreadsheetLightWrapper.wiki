@@ -6,4 +6,4 @@ The helper is also flexible in area of styling; you can go all out and really cu
 All of the static “OutputWorkbook” function overloads output bytes that will be used by webpage with a “Response” Header in this manner:
 First create the Data:  In this instance mock data is being used, but you will create a DataTable or DataSet from the output of procedures that are accessed from the in-house DAL
 
-Read the "Using the Excel Export Helper.pdf" file @ https://github.com/rdonalson/SpreadsheetLightWrapper/blob/master/Using%20the%20Excel%20Export%20Helper.pdf 
+Read the "Using the Excel Export Helper.pdf" file @ [Using the Excel Export Helper](https://github.com/rdonalson/SpreadsheetLightWrapper/blob/master/Using%20the%20Excel%20Export%20Helper.pdf )
