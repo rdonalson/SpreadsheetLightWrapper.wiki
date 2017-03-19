@@ -5,3 +5,5 @@ The helper is flexible in that it will place separate DataTables with no parent-
 The helper is also flexible in area of styling; you can go all out and really customize the output with User-Defined Columns, and Styling for all sections, or you can just call the base “OutputWorkbook” function and it will just export the data with default styling.
 All of the static “OutputWorkbook” function overloads output bytes that will be used by webpage with a “Response” Header in this manner:
 First create the Data:  In this instance mock data is being used, but you will create a DataTable or DataSet from the output of procedures that are accessed from the in-house DAL
+
+Read the "Using the Excel Export Helper.pdf" file
